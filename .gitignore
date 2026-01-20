@@ -1,0 +1,16 @@
+# n8n data (contains sensitive credentials)
+n8n_data/.n8n/config
+n8n_data/.n8n/database.sqlite
+n8n_data/.n8n/nodes/
+
+# Environment files
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
